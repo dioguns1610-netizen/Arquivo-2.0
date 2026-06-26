@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS public.get_processes_with_documents_count(p_search TEXT);

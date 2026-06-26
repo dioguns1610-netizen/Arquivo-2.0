@@ -1,0 +1,4 @@
+key,value,updated_at
+branding,"{""logo_url"": null, ""org_name"": ""PREFEITURA MUNICIPAL"", ""org_subtitle"": ""Sistema de Gestão de Arquivo Municipal""}",2026-05-14 19:56:09.466766+00
+secretarias,"[""FEMBOM"", ""FUNDEB"", ""FUNDO DE PREVIDENCIA DE TRINDADE"", ""FUNDO MUNIC DOS DIREITOS DA CRIANCA E ADOLESCENTE"", ""FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL"", ""FUNDO MUNICIPAL DE CULTURA DE TRINDADE - FMCT"", ""FUNDO MUNICIPAL DE EDUCAÇÃO - FME"", ""FUNDO MUNICIPAL DE SAUDE"", ""PODER EXECUTIVO"", ""PROCON""]",2026-05-15 12:45:30.501221+00
+import_mapping,"{""ANO"": ""ano"", ""PROCESSO"": ""numero_processo"", ""SECRETARIA / FONT. RECURSO"": ""secretaria_empenho""}",2026-05-15 19:11:28.118131+00
